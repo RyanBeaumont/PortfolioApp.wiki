@@ -6,7 +6,9 @@
 
 cd <app_name> Go into folder
 
-# `rails s -b 0.0.0.0`   Run the App (ctrl+c to quit)
+`rails s -b 0.0.0.0`   Run the App (ctrl+c to quit)
+
+# Create a Student model
 
 `rails generate scaffold Student name:string, date:date, etc...`  Create the Student class with all data fields
 
@@ -21,14 +23,17 @@ cd <app_name> Go into folder
 
 # Rails Testing
 Add tests to test/models/student_test.rb
+
+`rails test test/models/student_test.rb`   Test the student class
+
+`rails test test/models`   Test all models
+
 example test:
-`test "Should raise error saving student without first name" do`
-    `assert_raises ActiveRecord::RecordInvalid do`
-
-      `Student.create!(last_name:"Bork",school_email:"b@msudenver.edu",major:"BS")`
-
-    `end`
-  `end`
+```test "Should raise error saving student without first name" do```
+    ```assert_raises ActiveRecord::RecordInvalid do```
+      ```Student.create!(last_name:"Bork",school_email:"b@msudenver.edu",major:"BS")```
+    ```end```
+  ```end```
 
 Define existing data in fixtures/students.yml
 
