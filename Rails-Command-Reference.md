@@ -29,11 +29,13 @@ Add tests to test/models/student_test.rb
 `rails test test/models`   Test all models
 
 example test:
-```test "Should raise error saving student without first name" do```
-    ```assert_raises ActiveRecord::RecordInvalid do```
-      ```Student.create!(last_name:"Bork",school_email:"b@msudenver.edu",major:"BS")```
-    ```end```
-  ```end```
+````md
+test "Should raise error saving student without first name" do
+    assert_raises ActiveRecord::RecordInvalid do
+      Student.create!(last_name:"Bork",school_email:"b@msudenver.edu",major:"BS")
+    end
+  end
+````
 
 Define existing data in fixtures/students.yml
 
