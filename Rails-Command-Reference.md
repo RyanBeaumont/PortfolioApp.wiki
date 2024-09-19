@@ -19,7 +19,7 @@ cd <app_name> Go into folder
 `rails db:rollback`    Remove most recent changes to database
 
 
-#Rails Testing
+# Rails Testing
 Add tests to test/models/student_test.rb
 example test:
 `test "Should raise error saving student without first name" do`
@@ -30,7 +30,7 @@ example test:
 
 Define existing data in fixtures/students.yml
 
-#Rails validation
+# Rails validation
 Add validators to models/student.rb
 example:
 `validates :school_email, presence:true, uniqueness:true`
