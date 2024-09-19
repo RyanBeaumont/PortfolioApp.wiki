@@ -1,7 +1,7 @@
 ### Install rails active storage:
 `rails active_storage:install`
 
-### Run the database Migrations:
+### Run the database migrations:
 `rails db:migrate`
 
 ### Modify the student _model_
