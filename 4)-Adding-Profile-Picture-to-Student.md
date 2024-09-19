@@ -8,7 +8,7 @@
 ```ruby
 class Student < ApplicationRecord
   has_one_attached :profile_picture
-end
+
 ```
 
 ### Modify the form _view_
