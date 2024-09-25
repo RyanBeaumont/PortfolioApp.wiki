@@ -90,10 +90,10 @@ or
 `docker image`
 
 * Build image from Dockerfile:
-docker build -t image_name directory
+`docker build -t image_name directory`
 
-* Tag an image
-docker tag image_name new_image
+* Tag an image:
+`docker tag image_name new_image`
 
 ## Docker information
 
