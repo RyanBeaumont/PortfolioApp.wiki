@@ -1,19 +1,113 @@
-# Pulling and Running a pre-made image:
+# Table of Contents
+## Pulling and Running a pre-made image:
 
-_**Pulling an image:**_
-
+* Pulling an image:
 `docker pull image/directory`
 
-_**Running the image and creating a new container:**_ 
-
+* Running the image and creating a new container:
 `docker run -it -p 3000:3000 -v ${pwd}:/workspace username/image_name`
+
+> docker run: starts a new container from the image
+
+> -it: creates the interactive terminal
+
+> -p 3000:3000: sets port 3000 as the mapped port in the container
+
+> -v ${pwd}:/workspace: mounts host machine to /workspace in container
+
+> username/image_name: which image to use
+
 
 ## Basic Container Commands
 
-_**List current running containers:**_
-
+* List current running containers:
 `docker ps`
 
-_**List all running containers:**_
-
+* List all running containers:
 `docker ps -a`
+
+* Start a docker container:
+`docker start container_id_or_name`
+
+* enter running container:
+`docker exec -it container_id_or_name`
+or
+`docker attach container_id_or_name`
+
+* Stop a docker container:
+`docker stop container_id_or_name`
+
+* Restart a docker container:
+`docker restart container_id_or_name`
+
+## Container and Image handling (Advanced Commands)
+
+### Containers
+
+* Remove a container:
+`docker rm container_id_or_name`
+
+* Remove a running container:
+`docker rm -f container_id_or_name`
+
+* Copy a file from host to container:
+`docker cp target container_id_or_name:source`
+
+* Copy a file from container to host:
+`docker cp container_id_or_name:source target`
+
+* Rename a container:
+`docker rename old_name new_name`
+
+* create an image from a container:
+`docker commit container`
+
+### Images
+
+* Download an image:
+`docker pull image_name`
+
+* Upload to repository (DockerHub)
+`docker push image_name`
+
+* Remove an image:
+`docker rmi image_name`
+
+* List all images:
+`docker image`
+
+* Build image from Dockerfile:
+docker build -t image_name directory
+
+* Tag an image
+docker tag image_name new_image
+
+## Docker information
+
+* Show container log:
+`docker logs container_id_or_name`
+
+* Show container processes:
+`docker top container_id_or_name`
+
+* Show stats of running container:
+`docker stats`
+
+* Show version of Docker:
+`docker version`
+
+* Show modified files in container:
+`docker diff container_id_or_name`
+
+## Docker Desktop
+
+Docker Desktop is an excellent way to achieve certain docker functions using a visual UI instead of the command line.
+
+* An alternate way to start a container is through the docker desktop app.  Go to containers and press play.
+![image](https://github.com/user-attachments/assets/d1fc841f-2f28-40dd-a35e-c902c4d8fc06)
+
+* The best use of Docker Desktop is container inspection.  As Logs, Files, Stats, and more can be viewed by clicking on the container name.
+![image](https://github.com/user-attachments/assets/1395ce8b-5ae3-4036-bfe4-a86217f78474)
+![image](https://github.com/user-attachments/assets/8e21c546-cc5c-4573-a9e1-93b0fa0496dd)
+
+
