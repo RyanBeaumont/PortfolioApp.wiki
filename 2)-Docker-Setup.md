@@ -1,6 +1,6 @@
 # Docker Setup
 
-This page covers the basic docker commands needed to run docker containers and use images, as well as, basic tasks that can be accomplished using Docker Desktop.
+This page covers the basic docker commands needed to run docker containers and use images, as well as, basic tasks that can be accomplished using Docker Desktop.  First make sure to download Docker Desktop from: https://www.docker.com/products/docker-desktop/ , and, if using Windows, run `wsl --install` to use Linux commands in Windows.
 
 # Table of Contents
 
