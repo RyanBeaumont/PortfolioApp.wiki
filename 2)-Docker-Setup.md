@@ -1,5 +1,18 @@
+# Docker Setup
+
+This page covers the basic docker commands needed to run docker containers and use images, as well as, basic tasks that can be accomplished using Docker Desktop.
+
 # Table of Contents
-## Pulling and Running a pre-made image:
+
+1. [Pulling and Running a Pre-made Image](#pulling-and-running-a-pre-made-image)
+2. [Basic Container Commands](#Basic-Container-Commands)
+3. [Container and Image handling (Advanced Commands)](#Container-and-Image-handling-(Advanced-Commands))
+a. [Containers](#Containers)
+b. [Images](#Images)
+4. [Docker Information](#Docker-Information)
+5. [Docker Desktop](#Docker-Desktop)
+ 
+## Pulling and Running a Pre-made Image:
 
 * Pulling an image:
 `docker pull image/directory`
