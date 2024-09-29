@@ -21,7 +21,7 @@ class Student < ApplicationRecord
 
 ### Modify the student _view_
 ```ruby
-<% if @student.profile_picture.attached? %>
+<% if student.profile_picture.attached? %>
   <%= image_tag student.profile_picture, size: "150x150" %>
 <% else %>
   <p>No profile picture uploaded.</p>
