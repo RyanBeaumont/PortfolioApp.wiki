@@ -38,14 +38,19 @@ b. [Images](#Images)
 
 * List all running containers:
 `docker ps -a`
+![image](https://github.com/user-attachments/assets/f04fa5f3-a9dd-48bd-ae02-dfeae14a331c)
 
 * Start a docker container:
 `docker start container_id_or_name`
+![image](https://github.com/user-attachments/assets/c5ae2b03-c195-4e4b-8124-df9e21324935)
 
 * enter running container:
 `docker exec -it container_id_or_name`
 or
 `docker attach container_id_or_name`
+![Screenshot 2024-09-30 173426](https://github.com/user-attachments/assets/4e7bec43-fe80-49d3-86aa-956744e5d506)
+> Highlighted in Green, displays that you are in current working environment/container.
+
 
 * Stop a docker container:
 `docker stop container_id_or_name`
