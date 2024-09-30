@@ -4,7 +4,7 @@ This page covers a what docker is, the basic docker commands needed to run docke
 
 # Table of Contents
 
-1.
+1. [What is Docker?](#what-is-docker)
 2. [Pulling and Running a Pre-made Image](#pulling-and-running-a-pre-made-image)
 3. [Basic Container Commands](#Basic-Container-Commands)
 4. [Container and Image handling (Advanced Commands)](#Container-and-Image-handling-(Advanced-Commands))
