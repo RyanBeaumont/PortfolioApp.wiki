@@ -48,7 +48,7 @@ b. [Images](#Images)
 `docker exec -it container_id_or_name`
 or
 `docker attach container_id_or_name`
-![Screenshot 2024-09-30 173426](https://github.com/user-attachments/assets/4e7bec43-fe80-49d3-86aa-956744e5d506)
+![Screenshot 2024-09-30 173426](https://github.com/user-attachments/assets/cd47881e-73e6-4242-b330-bf1de65158b3)
 > Highlighted in Green, displays that you are in current working environment/container.
 
 
