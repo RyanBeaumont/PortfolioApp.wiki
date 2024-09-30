@@ -1,16 +1,21 @@
 # Docker Setup
 
-This page covers the basic docker commands needed to run docker containers and use images, as well as, basic tasks that can be accomplished using Docker Desktop.  First make sure to download Docker Desktop from: https://www.docker.com/products/docker-desktop/ , and, if using Windows, run `wsl --install` to use Linux commands in Windows.
+This page covers a what docker is, the basic docker commands needed to run docker containers and use images, and basic tasks that can be accomplished using Docker Desktop.  First make sure to download Docker Desktop from: https://www.docker.com/products/docker-desktop/ , and, if using Windows, run `wsl --install` to use Linux commands in Windows.
 
 # Table of Contents
 
-1. [Pulling and Running a Pre-made Image](#pulling-and-running-a-pre-made-image)
-2. [Basic Container Commands](#Basic-Container-Commands)
-3. [Container and Image handling (Advanced Commands)](#Container-and-Image-handling-(Advanced-Commands))
+1.
+2. [Pulling and Running a Pre-made Image](#pulling-and-running-a-pre-made-image)
+3. [Basic Container Commands](#Basic-Container-Commands)
+4. [Container and Image handling (Advanced Commands)](#Container-and-Image-handling-(Advanced-Commands))
 a. [Containers](#Containers)
 b. [Images](#Images)
-4. [Docker Information](#Docker-Information)
-5. [Docker Desktop](#Docker-Desktop)
+5. [Docker Information](#Docker-Information)
+6. [Docker Desktop](#Docker-Desktop)
+
+## What is Docker?
+
+Docker is a program that allows users to run programs in an isolated environment known as containers.  This is to ensure bugs do not occur due to different working development environments (different hardware).  It also provides the ability to pull Images.  Images are packages for programs that include all required libraries and dependencies for the program to run.  The combination of Image and Container allows developers to have a unified development environment without worry of hardware interference or a missing dependency.
  
 ## Pulling and Running a Pre-made Image:
 
