@@ -41,27 +41,42 @@ Docker is a program that allows users to run programs in an isolated environment
 * List current running containers:
 `docker ps`
 
+> ![image](https://github.com/user-attachments/assets/be542d5e-09e9-4add-9339-508f7dfeffed)
+
+> (Above) No Docker container running
+
+> ![image](https://github.com/user-attachments/assets/9daa2dcd-abcd-4b1d-a12b-e894d3af2077)
+
+> (Above) Docker container running
+
+
 * List all running containers:
 `docker ps -a`
-![image](https://github.com/user-attachments/assets/f04fa5f3-a9dd-48bd-ae02-dfeae14a331c)
+
+> ![image](https://github.com/user-attachments/assets/f04fa5f3-a9dd-48bd-ae02-dfeae14a331c)
 
 * Start a docker container:
 `docker start container_id_or_name`
-![image](https://github.com/user-attachments/assets/c5ae2b03-c195-4e4b-8124-df9e21324935)
+> ![image](https://github.com/user-attachments/assets/c5ae2b03-c195-4e4b-8124-df9e21324935)
 
 * enter running container:
 `docker exec -it container_id_or_name`
 or
 `docker attach container_id_or_name`
-![Screenshot 2024-09-30 173426](https://github.com/user-attachments/assets/cd47881e-73e6-4242-b330-bf1de65158b3)
+> ![Screenshot 2024-09-30 173426](https://github.com/user-attachments/assets/cd47881e-73e6-4242-b330-bf1de65158b3)
+
 > Highlighted in Green, displays that you are in current working environment/container.
 
 
 * Stop a docker container:
 `docker stop container_id_or_name`
 
+> ![image](https://github.com/user-attachments/assets/73b93387-9212-42af-bca9-6fbb38891e79)
+
 * Restart a docker container:
 `docker restart container_id_or_name`
+
+> ![image](https://github.com/user-attachments/assets/7150863c-d20f-4a4d-806f-5ead1ea1952b)
 
 ## Container and Image handling (Advanced Commands)
 
