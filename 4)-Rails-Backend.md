@@ -1,3 +1,7 @@
+# Table of Contents
+
+
+## Adding Profile Picture to Student
 ### Install rails active storage:
 `rails active_storage:install`
 
