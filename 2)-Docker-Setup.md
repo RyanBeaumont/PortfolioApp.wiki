@@ -8,8 +8,10 @@ This page covers a what docker is, the basic docker commands needed to run docke
 2. [Pulling and Running a Pre-made Image](#pulling-and-running-a-pre-made-image)
 3. [Basic Container Commands](#Basic-Container-Commands)
 4. [Container and Image handling (Advanced Commands)](#Container-and-Image-handling-(Advanced-Commands))
-a. [Containers](#Containers)
-b. [Images](#Images)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a. [Containers](#Containers)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. [Images](#Images)
+
 5. [Docker Information](#Docker-Information)
 6. [Docker Desktop](#Docker-Desktop)
 
