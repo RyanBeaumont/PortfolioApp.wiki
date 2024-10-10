@@ -5,5 +5,6 @@ Table of Contents:
 2. [Docker Setup](https://github.com/RyanBeaumont/PortfolioApp/wiki/2%29-Docker-Setup)
 3. [Rails Command Reference](https://github.com/RyanBeaumont/PortfolioApp/wiki/3%29-Rails-Command-Reference)
 4. [Rails Backend](https://github.com/RyanBeaumont/PortfolioApp/wiki/4%29-Rails-Backend)
-5. [Bootstrap](https://github.com/RyanBeaumont/PortfolioApp/wiki/5%29-Bootstrap)
-6. [Search Function](https://github.com/RyanBeaumont/PortfolioApp/wiki/Search-Function)
+5. [Search Function](https://github.com/RyanBeaumont/PortfolioApp/wiki/Search-Function)
+6. [Bootstrap](https://github.com/RyanBeaumont/PortfolioApp/wiki/5%29-Bootstrap)
+
