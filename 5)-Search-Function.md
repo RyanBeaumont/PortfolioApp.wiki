@@ -13,7 +13,7 @@ Rails.logger.info "Params: #{params.inspect}"
 Hide students from view when no major selected: 
 ```ruby
 if @search_params[:major].present?
-      @students = @students.where(major: @search_params[:major])
-   else
-      @students = Student.none
+    @students = @students.where(major: @search_params[:major])
+else
+    @students = Student.none
 ```
