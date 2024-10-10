@@ -1,4 +1,5 @@
 # Table of Contents
+1. [Adding Profile Picture to Student](#Adding-profile-picture-to-student)
 
 
 ## Adding Profile Picture to Student
