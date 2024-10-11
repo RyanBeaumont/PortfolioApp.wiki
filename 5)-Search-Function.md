@@ -1,3 +1,5 @@
+# Search Function
+
 ## In students_controller.rb within def index
 
 Show students based on params:
