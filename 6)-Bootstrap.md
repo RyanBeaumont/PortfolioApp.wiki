@@ -21,7 +21,7 @@ For example, example code from bootstrap doc that will give a nav bar with a log
 
 ### Dropdown Menu
 
-#### If dropdown Menu is not working, Include Bootstrap JavaScript via CDN at the bottom of the ```<body>``` tag
+* If dropdown Menu is not working, Include Bootstrap JavaScript via CDN at the bottom of the ```<body>``` tag
 ``` 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 ```
