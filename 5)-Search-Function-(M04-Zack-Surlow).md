@@ -1,5 +1,30 @@
 # Search Function
 
+Create a _search_form.html.erb
+
+## In _search_form.html.erb
+
+Actual Search
+```html
+<div>
+     <%=form.label :major, "Select Major", class: "form-label" %>
+     <%=form.select :major, options_for_select(Student::VALID_MAJORS), {prompt: "Select a Major"}, name:'search[major]', class: "form-control" %>
+</div>
+```
+Search Button
+```
+<div>
+     <%=form.submit "Search", class: "btn btn-primary" %>
+</div>
+```
+Show all button (Courtesy of Aman)
+```
+<div>
+     <%= link_to "Show All",students_path(show_all: true), method: :get, class: "btn btn-secondary" %>
+</div>
+
+```
+
 ## In students_controller.rb within def index
 
 Show students based on params:
@@ -12,10 +37,13 @@ Rails.logger.info "Params: #{params.inspect}"
     Rails.logger.info "Search Params: #{@search_params.inspect}"
 ```
 
-Hide students from view when no major selected: 
+Hide students from view when no major selected, or use show all (Show all figure out by Aman): 
 ```ruby
-if @search_params[:major].present?
+if params[:show_all] == "true"
+    @students = Student.all
+elsif @search_params[:major].present?
     @students = @students.where(major: @search_params[:major])
 else
     @students = Student.none
 ```
+
