@@ -12,13 +12,13 @@ Actual Search
 </div>
 ```
 Search Button
-```
+```html
 <div>
      <%=form.submit "Search", class: "btn btn-primary" %>
 </div>
 ```
 Show all button (Courtesy of Aman)
-```
+```html
 <div>
      <%= link_to "Show All",students_path(show_all: true), method: :get, class: "btn btn-secondary" %>
 </div>
