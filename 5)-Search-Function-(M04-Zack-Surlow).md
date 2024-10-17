@@ -37,7 +37,7 @@ Rails.logger.info "Params: #{params.inspect}"
     Rails.logger.info "Search Params: #{@search_params.inspect}"
 ```
 
-Hide students from view when no major selected, or use show all (Show all figure out by Aman): 
+Hide students from view when no major selected, or use show all ('Show All' figured out by Aman): 
 ```ruby
 if params[:show_all] == "true"
     @students = Student.all
