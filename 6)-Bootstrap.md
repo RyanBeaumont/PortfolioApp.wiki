@@ -38,6 +38,8 @@ For example, example code from bootstrap doc that will give a nav bar with a log
 
 * Add bootstrap code In the ```search_form.html.erb``` file
 
+Below is the modified bootstrap code
+
 ```
 <h3>Search Results:</h3>
 <table class="table table-striped table-hover">
