@@ -1,4 +1,5 @@
 # Search Function
+This section covers how to create the search function in the portfolio app.
 
 ## In student.rb
 add a list of valid majors
