@@ -1,4 +1,4 @@
-# Search Function
+# Search Function (M04 Zack Surlow)
 This section covers how to create the search function in the portfolio app.
 
 ## In student.rb
