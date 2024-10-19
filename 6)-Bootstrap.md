@@ -1,7 +1,8 @@
 # Bootstrap
 
+## Add a NavBar
 
-### Add a NavBar
+### [Link to Bootstrap NavBar Docs](https://getbootstrap.com/docs/5.3/components/navbar/)
 
 In the ```layout/application.html.erb``` file add bootstrap code in the body tag
 
@@ -26,3 +27,58 @@ For example, example code from bootstrap doc that will give a nav bar with a log
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 ```
 <img width="900" height="190" alt="Screenshot 2024-10-11 at 8 20 46 AM" src="https://github.com/user-attachments/assets/3008b2b1-d680-451e-83db-bd5947c75510">
+
+
+## Table
+
+
+### [Link to Bootstrap table Docs](https://getbootstrap.com/docs/5.3/content/tables/)
+
+<img width="700" alt="Screenshot 2024-10-19 at 12 33 51 PM" src="https://github.com/user-attachments/assets/ef725207-bbe1-4a1d-8381-dc04f06f0a65">
+
+* Add bootstrap code In the ```search_form.html.erb``` file
+
+```
+<h3>Search Results:</h3>
+<table class="table table-striped table-hover">
+    
+  <thead>
+    <tr>
+      <th>First Name</th>
+      <th>Last Name</th>
+      <th>Major</th>
+      <th>Graduation Date</th>
+      <th colspan="3">Actions</th>
+    </tr>
+  </thead>
+    <% @students.each do |student| %>
+      <tr>
+        <td><%= student.first_name %></td>
+        <td><%= student.last_name %></td>
+        <td><%= student.major %></td>
+        <td><%= student.expected_graduation_date.strftime("%b %d, %Y") if student.expected_graduation_date %></td>
+        <td><%= link_to 'Show', student, class: 'btn btn-info btn-sm' %></td>
+        <td><%= link_to 'Edit', edit_student_path(student), class: 'btn btn-warning btn-sm' %></td>
+        <td><%= button_to 'Delete', student, method: :delete, data: { confirm: 'Are you sure?' },class: 'btn btn-danger btn-sm' %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+
+```
+
+* After that Add an if condition to show an alert 
+
+This code will display the message "No students found" if the @students variable is empty. Otherwise, it will not display anything.
+
+```
+<% if @students.empty? %>
+  <p class="alert alert-warning">No students found</p>
+<% end %>
+```
+
+
+
+
+
+
