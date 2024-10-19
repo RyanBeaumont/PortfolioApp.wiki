@@ -6,5 +6,5 @@ Table of Contents:
 3. [Rails Command Reference](https://github.com/RyanBeaumont/PortfolioApp/wiki/3%29-Rails-Command-Reference)
 4. [Rails Backend](https://github.com/RyanBeaumont/PortfolioApp/wiki/4%29-Rails-Backend)
 5. [Search Function (M04 Zack Surlow)](https://github.com/RyanBeaumont/PortfolioApp/wiki/5%29-Search-Function)
-6. [Bootstrap (Amanuel Ababiya)](https://github.com/RyanBeaumont/PortfolioApp/wiki/6%29-Bootstrap-(Amanuel Ababiya))
+6. [Bootstrap (Amanuel Ababiya)](https://github.com/RyanBeaumont/PortfolioApp/wiki/6%29-Bootstrap-(Amanuel-Ababiya))
 
