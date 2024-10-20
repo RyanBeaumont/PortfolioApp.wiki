@@ -56,6 +56,9 @@ Show all button (Courtesy of Aman)
 
 ```
 
+To add the student list:
+[](Bootstrap (M04 Amanuel Ababiya)#Table)
+
 ## In students_controller.rb within def index
 
 Show students based on params:
