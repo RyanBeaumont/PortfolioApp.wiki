@@ -57,7 +57,7 @@ Show all button (Courtesy of Aman)
 ```
 
 To add the student list:
-[](Bootstrap (M04 Amanuel Ababiya)#Table)
+[https://github.com/RyanBeaumont/PortfolioApp/wiki/6)-Bootstrap-(M04-Amanuel-Ababiya)#table](Bootstrap-(M04-Amanuel-Ababiya)#table)
 
 ## In students_controller.rb within def index
 
