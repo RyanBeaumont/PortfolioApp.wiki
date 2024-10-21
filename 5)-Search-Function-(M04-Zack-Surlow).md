@@ -6,7 +6,7 @@ add a list of valid majors
 
 ```ruby
 VALID_MAJORS = ["Computer Engineering BS", "Computer Information Systems BS",
-        "Computer Science BS", "Cybersecurity Major", "Data Science and Machine Learning Major", "Any Major"]
+        "Computer Science BS", "Cybersecurity Major", "Data Science and Machine Learning Major"]
 
 validates :major, inclusion: {in: VALID_MAJORS, message: "%{value} is not a valid major"}
 ```
@@ -19,7 +19,8 @@ Actual Search
 ```html
 <div>
      <%=form.label :major, "Select Major", class: "form-label" %>
-     <%=form.select :major, options_for_select(Student::VALID_MAJORS), {prompt: "Select a Major"}, name:'search[major]', 
+     <%=form.select :major, options_for_select(["Any Major"] + Student::VALID_MAJORS, 
+     @search_params[:major]), {prompt: "Select a Major"}, name:'search[major]',
      class: "form-control" %>
 </div>
 ```
