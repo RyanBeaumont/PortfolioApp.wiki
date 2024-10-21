@@ -20,6 +20,38 @@ For example, example code from bootstrap doc that will give a nav bar with a log
 
 <img width="989" alt="Screenshot 2024-10-11 at 8 19 00 AM" src="https://github.com/user-attachments/assets/c8267c66-e6e3-4411-8012-e2d116d058bc">
 
+* nav bar updated code with drop down menu
+
+``` 
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <%= image_tag "msudenver_logo.png", alt: "Logo", width: "230", height:"38"%>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link active dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Account</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Sign in</a></li>
+                <li><a class="dropdown-item" href="#">Sign out</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+  </nav>
+
+```
+
 ### Dropdown Menu
 
 * If dropdown Menu is not working, Include Bootstrap JavaScript via CDN at the bottom of the ```<body>``` tag
