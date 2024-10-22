@@ -41,7 +41,7 @@ Date Selector:
     <%=form.date_field :graduation_date, name:'search[graduation_date]',
     class: "form-control" %>
 </div>
-
+```
 
 Search Button
 ```html
@@ -49,6 +49,7 @@ Search Button
      <%=form.submit "Search", class: "btn btn-primary" %>
 </div>
 ```
+
 Show all button (Courtesy of Aman)
 ```html
 <div>
