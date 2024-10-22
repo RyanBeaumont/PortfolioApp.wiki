@@ -83,8 +83,7 @@ elsif @search_params[:major].present?
     else
       @students = @students.where(major: @search_params[:major])
     end
-else
-    @students = Student.none
+end
 ```
 
 Search by Graduation Date:
@@ -97,4 +96,13 @@ if @search_params[:graduation_date].present? && @search_params[:graduation_date_
         @students = @students.where('graduation_date > ?', @search_params[:graduation_date])
    end
 end
+```
+
+Show no students without searching:
+
+```ruby
+if @search_params[:major].blank? && @search_params[:graduation_date].blank?
+   @students = Student.none
+end
+```
 
