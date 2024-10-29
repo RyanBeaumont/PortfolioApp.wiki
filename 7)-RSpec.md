@@ -10,7 +10,7 @@ group :development, :test do
 4. Generate a student_spec.rb file to run tests with `rails generate rspec:request student`
 
 ## Adding Tests
-The generated rails file should look like this:
+The generated RSpec file should look like this:
 ```Ruby
 require 'rails_helper'
 
