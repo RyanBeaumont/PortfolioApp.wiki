@@ -25,7 +25,6 @@ end
 ```
 
 ### Add more tests within the original RSpec code block
-For example, this test checks of the create action successfully creates a new student when valid parrameters are provided. The valid attributes are defined using `let`
 ```Ruby
 describe "POST /students" do
     let(:valid_attributes) { { first_name: "Jane", last_name: "Doe", major: "Computer Science BS", graduation_date: "2024-05-15" } }
@@ -36,6 +35,7 @@ describe "POST /students" do
     end
 end
 ```
+For example, this test checks if the create action successfully creates a new student when valid parrameters are provided. The valid attributes are defined using `let`
 
 ## Run The Tests
 Run your tests with `rspec` in your terminal
