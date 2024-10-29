@@ -5,7 +5,7 @@
 group :development, :test do
      gem 'rspec-rails', '~> 6.0.0'
 ```
-2. run `bundle install`
+2. Run `bundle install`
 3. Generate boilerplate config with `rails generate rspec:install`
 4. Generate a student_spec.rb file to run tests with `rails generate rspec:request student`
 
