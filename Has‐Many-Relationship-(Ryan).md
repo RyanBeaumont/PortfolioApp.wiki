@@ -1,17 +1,17 @@
 # How to create a Has-Many Database Relationship
-Step 1: generate the Scaffold
+## Step 1: generate the Scaffold
 
 `rails generate scaffold Project title:string content:text`
 
 `rails db:migrate`
 
-Step 2: Define the HAS_MANY relationship
+## Step 2: Define the HAS_MANY relationship
 
 app/models/student.rb `has_many :projects, dependent: :destroy`
 
 app/models/project.rb `belongs_to :student`
 
-Step 3: Add logic to Controller
+## Step 3: Add logic to Controller
 
 app/controllers/projects_controller.rb CHANGE to only allow
 ```
@@ -44,7 +44,7 @@ private
     end
 ```
 
-Step 4: Modify Routes.RB
+## Step 4: Modify Routes.RB
 ```
 # Necessary Student routes and  portfolio routes
   resources :students, only: [:index, :show, :edit, :update, :destroy] do
