@@ -52,3 +52,20 @@ private
     resource :projects, only: [:index, :new, :create, :show, :edit, :update, :destroy] #nest project under student
   end
 ```
+
+## Step 5: Add Projects list to app/views/students/show.rb
+```
+<% @student.projects.each do |project| %>
+  <li>
+    <%= link_to project.title, student_projects_path(@student, project) %> <br>
+  </li>
+<%end%>
+
+<div>
+  <%= link_to "New Project", new_student_projects_path(@student) %>
+  <%= link_to "Edit this student", edit_student_path(@student) %> 
+  <%= link_to "Back to students", students_path %>
+
+  <%= button_to "Destroy this student", @student, method: :delete %>
+</div>
+```
