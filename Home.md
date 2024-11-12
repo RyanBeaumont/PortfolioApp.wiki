@@ -7,4 +7,4 @@ Table of Contents:
 4. [Rails Backend](https://github.com/RyanBeaumont/PortfolioApp/wiki/4%29-Rails-Backend)
 5. [Search Function (M04 Zack Surlow)](https://github.com/RyanBeaumont/PortfolioApp/wiki/5%29-%28M04-Zack-Surlow%29-Search-Function)
 6. [Bootstrap (M04 Amanuel Ababiya)](https://github.com/RyanBeaumont/PortfolioApp/wiki/6%29-Bootstrap-(M04-Amanuel-Ababiya))
-7. [RSpec](https://github.com/RyanBeaumont/PortfolioApp/wiki/7%29-RSpec)
+7. [RSpec (M04 Kyle Hosman)](https://github.com/RyanBeaumont/PortfolioApp/wiki/7%29-RSpec)
