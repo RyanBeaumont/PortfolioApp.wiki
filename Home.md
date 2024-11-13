@@ -10,5 +10,5 @@ Table of Contents:
 7. [RSpec (M04 Kyle Hosman)](https://github.com/RyanBeaumont/PortfolioApp/wiki/7%29-RSpec-(M04-Kyle-Hosman))
 8. [Has-Many Relationship (M06 Ryan)](https://github.com/RyanBeaumont/PortfolioApp/wiki/8%29-Has%E2%80%90Many-Relationship-(Ryan))
 9. [Routes (M06 Kyle Hosman)](https://github.com/RyanBeaumont/PortfolioApp/wiki/9%29-Routes-(M06-Kyle-Hosman))
-10.[Views (MO6 Amanuel Ababiya)](https://github.com/RyanBeaumont/PortfolioApp/wiki/10%29-Views-(M06-Amanuel-Ababiya))
+10. [Views (MO6 Amanuel Ababiya)](https://github.com/RyanBeaumont/PortfolioApp/wiki/10%29-Views-(M06-Amanuel-Ababiya))
 
