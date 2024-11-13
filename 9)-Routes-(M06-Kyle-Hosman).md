@@ -39,4 +39,4 @@ This will generate routes such as `GET /students/:student_id/courses`, which hel
 
 ## Testing your routes
 You can verify your routes by running this command in your terminal:
-`rails routes'
+`rails routes`
