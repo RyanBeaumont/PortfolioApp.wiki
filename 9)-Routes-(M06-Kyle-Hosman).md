@@ -25,3 +25,13 @@ end
 ```
 * `member` routes: add a route for actions like GET /students/:id/profile.
 * `collection` routes: add a route for actions like GET /students/graduated.
+
+## Nested Routes
+For resources that are related, you can nest them to reflect their relationship in the URL structure:
+```ruby
+Rails.application.routes.draw do
+  resources :students do
+    resources :courses
+  end
+end
+```
