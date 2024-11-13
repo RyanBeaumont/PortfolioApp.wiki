@@ -1,4 +1,4 @@
-# Updating Views (MO6 Amanuel Ababiya)
+# Views (MO6 Amanuel Ababiya)
 
 ## 1. Update `views/students/show.html.erb`
 
