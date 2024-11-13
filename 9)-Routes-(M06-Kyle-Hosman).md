@@ -23,8 +23,8 @@ Rails.application.routes.draw do
   end
 end
 ```
-* `member` routes: add a route for actions like GET /students/:id/profile.
-* `collection` routes: add a route for actions like GET /students/graduated.
+* `member` routes: add a route for actions like `GET /students/:id/profile`.
+* `collection` routes: add a route for actions like `GET /students/graduated`.
 
 ## Nested Routes
 For resources that are related, you can nest them to reflect their relationship in the URL structure:
@@ -35,3 +35,4 @@ Rails.application.routes.draw do
   end
 end
 ```
+This will generate routes such as `GET /students/:student_id/courses`, which helps represent a relationship where a student has many courses.
